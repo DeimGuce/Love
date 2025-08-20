@@ -28,7 +28,7 @@ $customer = $_SESSION['CustomerFN'];
       min-height: 100vh;
     }
 
-    /* Replaced Sidebar Stylinggg*/ 
+    /* Replaced Sidebar Styling*/ 
     .sidebar {
       width: 64px;
       background-color: #fff;
